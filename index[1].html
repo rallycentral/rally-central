@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rally Central — Your School. Your Pride. Shop school-inspired apparel from across the Four State area.">
+  <title>RALLY CENTRAL — Your School. Your Pride.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"><span>INDEPENDENT SCHOOL SPIRIT</span><span>FOUR STATE AREA&nbsp; / &nbsp;EST. 2026</span></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Rally Central home"><span class="brand-mark">RC</span><span class="brand-name">RALLY<br>CENTRAL<span class="brand-dot">.</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#schools">SCHOOLS</a><a href="#categories">SHOP APPAREL</a><a href="#about">ABOUT</a>
+    </nav>
+    <div class="header-right"><a href="#schools">FIND YOUR SCHOOL</a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="asterisk">✳</span> BUILT AROUND SCHOOL SPIRIT</div>
+        <p class="micro-copy">YOUR COLORS. YOUR COMMUNITY.<br>ALL IN ONE PLACE.</p>
+        <h1>YOUR<br>SCHOOL.<br><span>YOUR PRIDE.</span></h1>
+        <p class="hero-sub">The gear that brings your school together. Find your school and rep it wherever you go.</p>
+        <a class="cta" href="#schools">FIND YOUR SCHOOL <span>↗</span></a>
+        <div class="hero-index"><span>RC—001</span><span>THE SPIRIT COLLECTION</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-main"><div class="photo-overlay">FRIDAY NIGHT<br>LIGHTS / 001</div><div class="photo-placeholder"><span>GAME</span><span>DAY</span><small>YOUR SCHOOL. YOUR CROWD.</small></div></div>
+        <div class="photo-small"><div class="small-placeholder"><span>SHOW</span><span>UP.</span></div></div>
+        <div class="yellow-card"><span class="card-symbol">✳</span><p>MADE FOR<br>THE HOME TEAM.</p><b>RC / 26</b><div class="barcode"></div></div>
+        <div class="vertical-note">36° 35' N &nbsp; / &nbsp; FOUR STATE REGION</div>
+      </div>
+      <div class="hero-bottom"><span>01 / 04</span><span>SPIRIT ISN'T JUST A GAME.</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="school-finder section-pad" id="schools">
+      <div class="section-kicker">02 — FIND YOUR SCHOOL</div>
+      <div class="section-heading"><h2>FIND YOUR<br><span>HOME TEAM.</span></h2><p>Search by school, mascot, or city.<br>Your school's collection starts here.</p></div>
+      <div class="search-wrap"><span class="search-icon">⌕</span><input id="schoolSearch" type="search" placeholder="SEARCH SCHOOL, MASCOT OR CITY" aria-label="Search by school, mascot or city"><span class="search-hint">ENTER TO SEARCH</span></div>
+      <div class="state-tabs" role="group" aria-label="Filter schools by state">
+        <button class="state-tab active" data-state="all">ALL SCHOOLS</button>
+        <button class="state-tab" data-state="OK">NE OKLAHOMA</button>
+        <button class="state-tab" data-state="KS">SE KANSAS</button>
+        <button class="state-tab" data-state="MO">SW MISSOURI</button>
+        <button class="state-tab" data-state="AR">NW ARKANSAS</button>
+      </div>
+      <div id="schoolResults" class="school-grid" aria-live="polite"></div>
+      <p class="results-note" id="resultsNote">SAMPLE SCHOOL DIRECTORY — MORE SCHOOLS COMING SOON.</p>
+    </section>
+
+    <section class="category-section section-pad" id="categories">
+      <div class="section-kicker">03 — THE COLLECTION</div>
+      <div class="section-heading"><h2>REP YOUR<br><span>COLORS.</span></h2><p>Everyday gear. Game-day energy.<br>Made to show where you stand.</p></div>
+      <div class="category-grid">
+        <a class="category-card category-large" href="#schools"><span class="category-number">01 / TOPS</span><strong>TEE<br>SHIRTS</strong><span class="category-link">EXPLORE COLLECTION ↗</span></a>
+        <a class="category-card category-dark" href="#schools"><span class="category-number">02 / LAYERS</span><strong>HOODIES<br>& CREWNECKS</strong><span class="category-link">EXPLORE COLLECTION ↗</span></a>
+        <a class="category-card category-light" href="#schools"><span class="category-number">03 / EVERYDAY</span><strong>LONG SLEEVE<br>& PERFORMANCE</strong><span class="category-link">EXPLORE COLLECTION ↗</span></a>
+        <a class="category-card category-accent" href="#schools"><span class="category-number">04 / EXTRAS</span><strong>SHORTS<br>& DECALS</strong><span class="category-link">EXPLORE COLLECTION ↗</span></a>
+      </div>
+      <p class="category-footnote">T-SHIRTS / HOODIES / CREWNECKS / LONG SLEEVE / PERFORMANCE / SHORTS / DECALS & STICKERS</p>
+    </section>
+
+    <section class="manifesto" id="about">
+      <div class="manifesto-mark">RC</div><div class="manifesto-content"><div class="section-kicker">04 — WHY RALLY CENTRAL</div><h2>ONE PLACE.<br>EVERY <span>HOME TEAM.</span></h2><p>From the first bell to the final whistle, school pride runs deep. Rally Central brings school-inspired apparel together in one place—so showing up for your team is simple.</p><a href="#schools" class="text-link">FIND YOUR SCHOOL ↗</a></div>
+      <div class="manifesto-stamp">YOUR<br>SCHOOL.<br>YOUR<br>PRIDE.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">RC</span><span class="brand-name">RALLY<br>CENTRAL<span class="brand-dot">.</span></span></a>
+    <div class="footer-tag">YOUR SCHOOL.<br>YOUR PRIDE.</div>
+    <div class="footer-meta"><span>FOUR STATE AREA / 2026</span><span>© RALLY CENTRAL. ALL RIGHTS RESERVED.</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
